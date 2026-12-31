@@ -1,16 +1,16 @@
 ---
 changelogVersion: 1
 plugin: "uiharuayako_reasoning-effort"
-version: "1.1.0"
+version: "1.2.0"
 locale: en
 translations:
   zh-CN: CHANGELOG.zh-CN.md
 ---
 # Changelog
 
-## [1.1.0]
+## [1.2.0]
 
 ### Added
 
-- Configure supported reasoning efforts, optional mappings and a fallback for each upstream model. Supported values always pass through.
-- Try the included DeepSeek examples to check passthrough, mapping and fallback before enabling the instance.
+- Set `mapping_first` per model to map a supported input such as `high` to a different level, such as `max`. Existing rules still pass supported values through by default.
+- Set `use_chat_template_kwargs` per model to move the resolved Chat Completions effort into `chat_template_kwargs.reasoning_effort` and preserve other template options.
